@@ -1,0 +1,122 @@
+*{ 
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-color: #e2eaff;
+color: #101632dd;
+
+}
+
+div,ul,nav,header,footer,a,a,li,label,body{
+    margin: 0;
+    padding: 0;
+}
+/* header */
+.header{
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    container-type: inline-size;
+    container-name: meme;
+}
+
+.header__open-nav-button{
+    color: #48e;
+    font-size: 3rem;
+    font-weight: 600;
+    position: absolute;
+    right: 10px;
+
+}
+
+.header__checkbox{
+    display: none;
+}
+.header__nav{
+    display: none;
+    background-color: #fff;
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    top: 0;
+    z-index: -1;
+}
+.header__checkbox:checked ~ .header__nav {
+    display: flex;
+    
+}
+.header__nav-list{
+    display: flex;
+    flex-direction: column;
+    height: 40vh;
+    margin: auto;
+    justify-content: space-evenly;
+}
+
+.header__logo{
+    max-width: 100%;
+    width: 64px;
+    margin: 10px 20px;
+}
+
+.header__nav-item{
+    list-style: none;
+}
+
+.header__nav-item a{
+    color: #48e;
+    text-decoration: none;
+}
+
+.header__nav-item a:not(:is(:hover,:active)){
+    text-decoration: none;
+}
+
+/* media queris */
+
+@container meme (min-width: 600px){
+    
+    .header__nav{
+        display: flex;
+        position: static;
+        height: auto;
+        width: auto;
+        justify-content: space-between;
+        z-index: auto;
+    }
+
+    .header__nav-list{
+        flex-direction: row;
+        height: auto;
+        margin: 0;
+        gap: 20px;
+        padding-right: 20px;
+    }
+    .header__open-nav-button{
+        display: none;
+    }
+}
+
+/* header end */
+
+/* profail section */
+.profile__wraper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #fff;
+}
+
+.profile__img-conteiner{
+    max-width: 100%;
+    overflow: hidden;
+    width: 700px;
+}
+
+.profile__img{
+    max-width: 100%;
+    width: 600px;
+}
